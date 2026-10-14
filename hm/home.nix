@@ -41,6 +41,7 @@
     mgba
     olympus
     pcmanfm
+    picat
     poptracker
     pulseaudio
     racket

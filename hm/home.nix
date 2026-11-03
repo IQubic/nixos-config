@@ -28,9 +28,6 @@
     cockatrice
     chromium
     dfu-util
-    (discord.override {
-      withOpenASAR = true;
-    })
     ffmpeg
     firefox
     gargoyle
@@ -46,6 +43,7 @@
     pulseaudio
     racket
     sxiv
+    vesktop
     vlc
     wine64Packages.stagingFull
     winetricks

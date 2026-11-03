@@ -241,7 +241,7 @@
   users.users.sophia = {
     isNormalUser = true;
     uid = 1000;
-    hashedPassword = "$y$j9T$lLex0.YOa5mpogb4DyU6d0$Ykw4hDYtLVotzxxlxySIGzuhGClrTfaZESY2QDU6c.8";
+    hashedPassword = "$y$j9T$T5fPQNJmZxwX0dfgqtjRE.$Vhjcq0ic2O65Ur59kO/DDGzLThmBRJI3exy/JtCRQA8";
     shell = pkgs.zsh;
     extraGroups = [
       "wheel"
